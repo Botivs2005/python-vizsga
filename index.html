@@ -9635,6 +9635,7 @@ function makeEditor(ed, value, runFn){
       extraKeys: {
         'Ctrl-Enter': () => runFn(false), 'Cmd-Enter': () => runFn(false),
         'Shift-Enter': () => runFn(true),
+        'Insert': () => {},
         'Down': c => { if(HINT.active){ moveHint(1); return; } return CodeMirror.Pass; },
         'Up': c => { if(HINT.active){ moveHint(-1); return; } return CodeMirror.Pass; },
         'Enter': c => { if(HINT.active){ pickHint(HINT.idx); return; } return CodeMirror.Pass; },
@@ -9648,6 +9649,7 @@ function makeEditor(ed, value, runFn){
         }
       }
     });
+    cm.toggleOverwrite(false);
     return {
       get: () => cm.getValue(), set: v => cm.setValue(v),
       onChange: f => cm.on('change', f), refresh: () => cm.refresh(), focus: () => cm.focus()
