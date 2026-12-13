@@ -1,0 +1,62 @@
+VIZSGA-STÍLUSÚ GYAKORLÓ FELADAT 01
+==================================
+
+Feladat (Premier League adatok)
+-------------------------------
+A 'pl.txt' fájl egy szezon mérkőzéseit tartalmazza. Minden sor tabulátorral elválasztott mezői:
+forduló, hazai csapat, vendégcsapat, hazai gólok száma, vendég gólok száma.
+A '#' kezdetű sorok megjegyzések, ezeket figyelmen kívül kell hagyni.
+
+1. Írj 'beolvas()' nevű függvényt, amely visszaadja a mérkőzések listáját (h, v, gh, gv) elemekből (gólok egész számként).
+2. Írj 'statisztika(csapat)' nevű függvényt, amely egy szótárat ad vissza a csapat szezonjáról:
+   'meccs', 'gyozelem', 'dontetlen', 'vereseg', 'rugott', 'kapott'.
+3. Írd ki a 'Liverpool FC' statisztikáját.
+4. Írd ki a 3 legtöbb gólt rúgó csapatot, gólszám szerint csökkenő sorrendben (egyenlőségnél név szerint).
+
+Kimenet (ellenőrzéshez)
+-----------------------
+{'meccs': 38, 'gyozelem': 14, 'dontetlen': 10, 'vereseg': 14, 'rugott': 47, 'kapott': 40}
+Manchester City 93
+Manchester United 89
+Arsenal FC 74
+
+Megoldás
+--------
+def beolvas():
+    adat = []
+    with open('pl.txt', encoding='utf-8') as f:
+        for sor in f:
+            if sor.startswith('#') or not sor.strip():
+                continue
+            ford, h, v, gh, gv = sor.rstrip('\n').split('\t')
+            adat.append((h, v, int(gh), int(gv)))
+    return adat
+
+ADAT = beolvas()
+
+def statisztika(csapat):
+    s = {'meccs': 0, 'gyozelem': 0, 'dontetlen': 0, 'vereseg': 0, 'rugott': 0, 'kapott': 0}
+    for h, v, gh, gv in ADAT:
+        if csapat == h:
+            me, ell = gh, gv
+        elif csapat == v:
+            me, ell = gv, gh
+        else:
+            continue
+        s['meccs'] += 1
+        s['rugott'] += me
+        s['kapott'] += ell
+        if me > ell:
+            s['gyozelem'] += 1
+        elif me == ell:
+            s['dontetlen'] += 1
+        else:
+            s['vereseg'] += 1
+    return s
+
+print(statisztika('Liverpool FC'))
+
+csapatok = {h for h, v, _, _ in ADAT} | {v for h, v, _, _ in ADAT}
+gol = sorted(((statisztika(c)['rugott'], c) for c in csapatok), key=lambda p: (-p[0], p[1]))
+for g, c in gol[:3]:
+    print(c, g)
