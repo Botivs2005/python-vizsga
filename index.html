@@ -1868,40 +1868,10 @@ print(diff)
 # 3. megoldás (comprehension, unpacking, slicing és zip)
 diff = [x - y for x, y in zip(a[1:], a[:-1])]
 print(diff)</textarea></div></div></section><section class="sec"><h2><span class="chip">Gyakorlat</span>Gyakorlat</h2><div class="secbody"><div class="md"><h3>Előadás anyag</h3>
-<p>Nézzük meg a 6. heti előadás anyagát tartalmazó Jupyter notebook (06_ea.ipynb) tartalmát! Futtassuk az egyes cellákat, módosítsunk, kisérletezzünk szabadon!</p></div>
-<div class="md"><h3>Feladatok</h3>
-<p>Készítsünk programokat az alábbi feladatokra! A megoldásoknál használjuk az előadáson elhangzottakat (pl. comprehension, haladó indexelés, kicsomagolás, zip, ...)!</p></div>
-<div class="md"><ul>
+<p>Nézzük meg a 6. heti előadás anyagát tartalmazó Jupyter notebook (06_ea.ipynb) tartalmát! Futtassuk az egyes cellákat, módosítsunk, kisérletezzünk szabadon!</p></div><div class="md"><h3>Feladatok</h3>
+<p>Készítsünk programokat az alábbi feladatokra! A megoldásoknál használjuk az előadáson elhangzottakat (pl. comprehension, haladó indexelés, kicsomagolás, zip, ...)!</p></div><div class="md"><ul>
 <li>Állítsuk elő comprehension-nel a [100, 90, 80, 70, 60, 50, 40, 30, 20, 10] listát!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-06-06_gyak-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Gyűjtsük ki feltételes comprehension-nel egy számokból álló lista pozitív elemeit egy új listába! Pl. [-1, 2, 0, 3] =&gt; [2, 3]</li>
-</ul></div>
-<div class="cell empty" data-key="ora-06-06_gyak-2"><div class="bar"><span class="lbl">Cella 2</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Fordítsuk meg egy sztring karaktereinek sorrendjét haladó indexeléssel! Pl. 'abc' =&gt; 'cba'.</li>
-</ul></div>
-<div class="cell empty" data-key="ora-06-06_gyak-3"><div class="bar"><span class="lbl">Cella 3</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Készítsünk szótárat egy <code>KULCS_1,ÉRTÉK_1, ... KULCS_n,ÉRTÉK_n</code> formátumú sztringből! Pl. 'alma,10,körte,20,barack,30' =&gt; {'alma': 10, 'körte': 20, 'barack': 30} (Tipp: a sztring darabolásához használjuk a split metódust!)</li>
-</ul></div>
-<div class="cell empty" data-key="ora-06-06_gyak-4"><div class="bar"><span class="lbl">Cella 4</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="cell empty" data-key="ora-06-06_gyak-5"><div class="bar"><span class="lbl">Cella 5</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><h3>Házi feladatok</h3>
-<p>Készítsünk programokat az alábbi feladatokra! A megoldásoknál használjuk az előadáson elhangzottakat (pl. sum, min, max, sorted függvények)!</p></div>
-<div class="md"><ul>
-<li>Egy műkorcsolyaversenyen N (&gt;=1) versenyző indul és M (&gt;=3) bíró pontoz. Minden versenyző minden bírótól pontosan egy db pontot kap (ami 0-tól 6-ig egy valós szám)! Ismerjük a versenyzők nevét, nemzetiségét (3 betűs sztring), és a bíróktól kapott pontjaikat. Számítsuk ki a versenyzők átlagpontjait, majd készítsünk olyan listát, amelyben a versenyzők összes adata (név, nemzetiség, pontok, átlagpont) szerepel! Minden versenyző legyen külön sorban, a pontok két tizedesjeggyel jelenjenek meg, egymás alá igazítva!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-06-06_gyak-6"><div class="bar"><span class="lbl">Cella 6</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Oldjuk meg a feladatot úgy is, hogy az átlagpontba az adott versenyző legnagyobb és legkisebb pontjának egy-egy előfordulását nem számítjuk be (a bírók részrehajlását elkerülendő)!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-06-06_gyak-7"><div class="bar"><span class="lbl">Cella 7</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Oldjuk meg a feladatot úgy is, hogy a lista eredménylista legyen (azaz olyan lista, amely az átlagpont szerint csökkenően rendezett)!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-06-06_gyak-8"><div class="bar"><span class="lbl">Cella 8</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div></div></section><section class="sec"><h2><span class="chip">Extra</span>Extra gyakorlás</h2><div class="secbody"><div class="md"><h4>1. Pozitív számok négyzete</h4><p>List comprehension segítségével add meg a lista pozitív elemeinek négyzetét! Teszt: <code>[-2, 3, 0, 5]</code> → <code>[9, 25]</code>.</p></div><div class="cell empty" data-key="ora-06-x1-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Pozitív számok négyzete</summary><div class="secbody"><div class="cell" data-key="ora-06-x1s-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>lista = [-2, 3, 0, 5]
+</ul></div><div class="cell empty" data-key="ora-06-06_gyak-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><section class="sec"><h2><span class="chip">Extra</span>Extra gyakorlás</h2><div class="secbody"><div class="md"><h4>1. Pozitív számok négyzete</h4><p>List comprehension segítségével add meg a lista pozitív elemeinek négyzetét! Teszt: <code>[-2, 3, 0, 5]</code> → <code>[9, 25]</code>.</p></div><div class="cell empty" data-key="ora-06-x1-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Pozitív számok négyzete</summary><div class="secbody"><div class="cell" data-key="ora-06-x1s-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>lista = [-2, 3, 0, 5]
 print([x * x for x in lista if x &gt; 0])</textarea></div><div class="md explain"><h4>Részletes magyarázat – mi történik a kódban?</h4><p><strong>Mi történik?</strong>
 - A list comprehension egy tömör formája a ciklusnak: <code>[kifejezés for elem in lista if feltétel]</code>.
 - Csak azok az elemek kerülnek be, ahol <code>x &gt; 0</code>, így a <code>-2</code> és a <code>0</code> kimarad.
@@ -1913,7 +1883,63 @@ for i, (n, q) in enumerate(zip(nevek, darab), 1):
 - A <code>zip(nevek, darab)</code> párokba rendezi a két lista elemeit: <code>('Alma', 3)</code>, <code>('Körte', 5)</code>, ...
 - Az <code>enumerate(..., 1)</code> sorszámot ad minden párhoz, és a számozást 1-essel kezdi, nem 0-val.
 - A <code>(n, q)</code> zárójeles felbontás a párból két változót készít.
-- Az f-sztring (<code>f'...'</code>) a változókat közvetlenül beilleszti a szövegbe.</p></div></div></details></div></section></section><section class="view" id="ora-07" hidden data-vid="ora-07"><header class="lhead"><div class="kicker">7. hét</div><h1>Függvények és lambda kifejezések</h1><div class="actions"><button class="btn ghost runall">Összes cella futtatása</button><button class="btn ghost donebtn">Kész jelölése ✓</button></div></header><section class="sec"><h2><span class="chip">Előadás</span>Előadás anyag</h2><div class="secbody"><div class="md"><h2><a href="https://docs.python.org/3/tutorial/controlflow.html#defining-functions" target="_blank" rel="noopener">Függvények</a></h2>
+- Az f-sztring (<code>f'...'</code>) a változókat közvetlenül beilleszti a szövegbe.</p></div></div></details></div></section><details class="sec solution"><summary>Megoldás – Lista 100-tól 10-ig comprehension-nel</summary><div class="secbody"><div class="cell" data-key="ora-06-06_gyak-s3-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>print([100 - 10 * i for i in range(10)])</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A <code>range(10)</code> tíz értéket ad, az <code>100 - 10*i</code> képlettel 100, 90, … 10 lesz belőle.</li>
+<li>A comprehension egy sorban építi fel a listát.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Gyűjtsük ki feltételes comprehension-nel egy számokból álló lista pozitív elemeit egy új listába! Pl. [-1, 2, 0, 3] =&gt; [2, 3]</li>
+</ul></div><div class="cell empty" data-key="ora-06-06_gyak-2"><div class="bar"><span class="lbl">Cella 2</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Pozitív elemek feltételes comprehension-nel</summary><div class="secbody"><div class="cell" data-key="ora-06-06_gyak-s5-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>lista = [-1, 2, 0, 3]
+print([x for x in lista if x &gt; 0])</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A <code>for x in lista</code> végigmegy az elemeken.</li>
+<li>Az <code>if x &gt; 0</code> csak a pozitívakat veszi be az új listába.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Fordítsuk meg egy sztring karaktereinek sorrendjét haladó indexeléssel! Pl. 'abc' =&gt; 'cba'.</li>
+</ul></div><div class="cell empty" data-key="ora-06-06_gyak-3"><div class="bar"><span class="lbl">Cella 3</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Sztring megfordítása haladó indexeléssel</summary><div class="secbody"><div class="cell" data-key="ora-06-06_gyak-s7-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>s = &#x27;abc&#x27;
+print(s[::-1])</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A <code>s[::-1]</code> szelet a teljes sztringen végigmegy, lépésköz −1-gyel, így fordított sorrend lesz.</li>
+<li>A szeletelés nem módosítja az eredeti sztringet.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Készítsünk szótárat egy <code>KULCS_1,ÉRTÉK_1, ... KULCS_n,ÉRTÉK_n</code> formátumú sztringből! Pl. 'alma,10,körte,20,barack,30' =&gt; {'alma': 10, 'körte': 20, 'barack': 30} (Tipp: a sztring darabolásához használjuk a split metódust!)</li>
+</ul></div><div class="cell empty" data-key="ora-06-06_gyak-4"><div class="bar"><span class="lbl">Cella 4</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Szótár sztringből</summary><div class="secbody"><div class="cell" data-key="ora-06-06_gyak-s9-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>s = &#x27;alma,10,körte,20,barack,30&#x27;
+adat = s.split(&#x27;,&#x27;)
+szotar = {adat[i]: int(adat[i + 1]) for i in range(0, len(adat), 2)}
+print(szotar)</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A <code>split(',')</code> vesszőnél darabolja a sztringet.</li>
+<li>A páros indexű elemek a kulcsok, a következő (páratlan) elemek az értékek.</li>
+<li>Az értékeket <code>int</code>-tel számmá alakítjuk.</li>
+</ul></div></div></details><div class="cell empty" data-key="ora-06-06_gyak-5"><div class="bar"><span class="lbl">Cella 5</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><div class="md"><h3>Házi feladatok</h3>
+<p>Készítsünk programokat az alábbi feladatokra! A megoldásoknál használjuk az előadáson elhangzottakat (pl. sum, min, max, sorted függvények)!</p></div><div class="md"><ul>
+<li>Egy műkorcsolyaversenyen N (&gt;=1) versenyző indul és M (&gt;=3) bíró pontoz. Minden versenyző minden bírótól pontosan egy db pontot kap (ami 0-tól 6-ig egy valós szám)! Ismerjük a versenyzők nevét, nemzetiségét (3 betűs sztring), és a bíróktól kapott pontjaikat. Számítsuk ki a versenyzők átlagpontjait, majd készítsünk olyan listát, amelyben a versenyzők összes adata (név, nemzetiség, pontok, átlagpont) szerepel! Minden versenyző legyen külön sorban, a pontok két tizedesjeggyel jelenjenek meg, egymás alá igazítva!</li>
+</ul></div><div class="cell empty" data-key="ora-06-06_gyak-6"><div class="bar"><span class="lbl">Cella 6</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Versenyzők átlagpontja és adatlista (házi)</summary><div class="secbody"><div class="cell" data-key="ora-06-06_gyak-s13-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>nevek = [&#x27;Kovács Anna&#x27;, &#x27;Nagy Béla&#x27;]
+nemzet = [&#x27;HUN&#x27;, &#x27;GER&#x27;]
+pontok = [[5.5, 5.8, 5.6, 5.2], [4.9, 5.0, 5.2, 5.1]]
+adatok = [(n, nat, p, sum(p) / len(p)) for n, nat, p in zip(nevek, nemzet, pontok)]
+for n, nat, p, atl in adatok:
+    print(f&quot;{n:&lt;14}{nat}  {&#x27; &#x27;.join(f&#x27;{x:.2f}&#x27; for x in p):&lt;26}{atl:.2f}&quot;)</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A <code>zip</code> egyszerre járja végig a neveket, nemzetiségeket és pontokat.</li>
+<li>Az átlag: az összeg osztva a bírók számával.</li>
+<li>A <code>:.2f</code> formázás két tizedesjegyet ad, a <code>&lt;</code> igazítás egymás alá rendezi a sorokat.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Oldjuk meg a feladatot úgy is, hogy az átlagpontba az adott versenyző legnagyobb és legkisebb pontjának egy-egy előfordulását nem számítjuk be (a bírók részrehajlását elkerülendő)!</li>
+</ul></div><div class="cell empty" data-key="ora-06-06_gyak-7"><div class="bar"><span class="lbl">Cella 7</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Átlagpont a szélsőértékek nélkül (házi)</summary><div class="secbody"><div class="cell" data-key="ora-06-06_gyak-s15-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>nevek = [&#x27;Kovács Anna&#x27;, &#x27;Nagy Béla&#x27;]
+pontok = [[5.5, 5.8, 5.6, 5.2], [4.9, 5.0, 5.2, 5.1]]
+for n, p in zip(nevek, pontok):
+    belso = sorted(p)[1:-1]
+    print(f&#x27;{n:&lt;14}{sum(belso) / len(belso):.2f}&#x27;)</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A <code>sorted(p)</code> rendezi a pontokat, így a legkisebb az első, a legnagyobb az utolsó elem.</li>
+<li>A <code>[1:-1]</code> szelettel kihagyjuk mindkettőt.</li>
+<li>A maradék elemek átlaga a korrigált átlagpont.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Oldjuk meg a feladatot úgy is, hogy a lista eredménylista legyen (azaz olyan lista, amely az átlagpont szerint csökkenően rendezett)!</li>
+</ul></div><div class="cell empty" data-key="ora-06-06_gyak-8"><div class="bar"><span class="lbl">Cella 8</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Eredménylista átlag szerint csökkenően (házi)</summary><div class="secbody"><div class="cell" data-key="ora-06-06_gyak-s17-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>nevek = [&#x27;Kovács Anna&#x27;, &#x27;Nagy Béla&#x27;]
+pontok = [[5.5, 5.8, 5.6, 5.2], [4.9, 5.0, 5.2, 5.1]]
+atlagok = [(n, sum(p) / len(p)) for n, p in zip(nevek, pontok)]
+for n, a in sorted(atlagok, key=lambda x: x[1], reverse=True):
+    print(f&#x27;{n:&lt;14}{a:.2f}&#x27;)</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A <code>sorted</code> a <code>key</code> paraméterrel az átlagpont szerint rendez.</li>
+<li>A <code>reverse=True</code> csökkenő sorrendet ad.</li>
+<li>Az eredménylista a legjobb átlaggal kezdődik.</li>
+</ul></div></div></details></div></section></section><section class="view" id="ora-07" hidden data-vid="ora-07"><header class="lhead"><div class="kicker">7. hét</div><h1>Függvények és lambda kifejezések</h1><div class="actions"><button class="btn ghost runall">Összes cella futtatása</button><button class="btn ghost donebtn">Kész jelölése ✓</button></div></header><section class="sec"><h2><span class="chip">Előadás</span>Előadás anyag</h2><div class="secbody"><div class="md"><h2><a href="https://docs.python.org/3/tutorial/controlflow.html#defining-functions" target="_blank" rel="noopener">Függvények</a></h2>
 <h3>Alapfogalmak</h3>
 <ul>
 <li>A függvény névvel ellátott alprogram, amely a program más részeiből meghívható.</li>
@@ -2061,68 +2087,10 @@ sorted(pairs, key=key_func)</textarea></div>
 <div class="cell" data-key="ora-07-07_ea-33"><div class="bar"><span class="lbl">Cella 33</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden># Szótárkulcsok rendezése az értékek szerint csökkenő sorrendbe.
 words = {&#x27;king&#x27;: 203, &#x27;denmark&#x27;: 24, &#x27;queen&#x27;: 192}
 sorted(words, key=lambda k: words[k], reverse=True)</textarea></div></div></section><section class="sec"><h2><span class="chip">Gyakorlat</span>Gyakorlat</h2><div class="secbody"><div class="md"><h3>Előadás anyag</h3>
-<p>Nézzük meg a 7. heti előadás anyagát tartalmazó Jupyter notebook (07_ea.ipynb) tartalmát! Futtassuk az egyes cellákat, módosítsunk, kisérletezzünk szabadon!</p></div>
-<div class="md"><h3>Feladatok</h3>
-<p>Készítsünk függvényeket az alábbi feladatok megoldására, majd teszteljük a függvények működését (azaz hívjuk meg őket valamilyen tesztadattal és írjuk ki a kapott eredményeket)!</p></div>
-<div class="md"><ul>
+<p>Nézzük meg a 7. heti előadás anyagát tartalmazó Jupyter notebook (07_ea.ipynb) tartalmát! Futtassuk az egyes cellákat, módosítsunk, kisérletezzünk szabadon!</p></div><div class="md"><h3>Feladatok</h3>
+<p>Készítsünk függvényeket az alábbi feladatok megoldására, majd teszteljük a függvények működését (azaz hívjuk meg őket valamilyen tesztadattal és írjuk ki a kapott eredményeket)!</p></div><div class="md"><ul>
 <li>Határozzuk meg két szám összegét!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-07-07_gyak-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Egy sztring karakterei különbözőek-e vagy sem? (Pl. 'Alma' -&gt; igen, 'alma' -&gt; nem)</li>
-</ul></div>
-<div class="cell empty" data-key="ora-07-07_gyak-2"><div class="bar"><span class="lbl">Cella 2</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Bővítsük az előadásanyagban szereplő másodfokú egyenlet megoldó függvényt (solve_quadratic) egy új, opcionális paraméterrel, amivel kérhető legyen a komplex gyökök kiszámítása is! A paraméter alapértelmezett értéke esetén csak valós gyököket számoljunk!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-07-07_gyak-3"><div class="bar"><span class="lbl">Cella 3</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Határozzuk meg egy sztringként megadott pozitív, bináris egész szám decimális értékét! (Pl. '110' -&gt; 6)</li>
-</ul></div>
-<div class="cell empty" data-key="ora-07-07_gyak-4"><div class="bar"><span class="lbl">Cella 4</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Egy számsorozat számtani sorozatot alkot-e vagy sem? (Pl. [1, 2, 3] -&gt; igen, [1, 2, 2] -&gt; nem)</li>
-</ul></div>
-<div class="cell empty" data-key="ora-07-07_gyak-5"><div class="bar"><span class="lbl">Cella 5</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Határozzuk meg egy pozitív egész szám, mint euróban kifizetendő pénzösszeg kifizetéséhez szükséges  legkevesebb címletet! Az euró címletei: 500, 200, 100, 50, 20, 10, 5, 2, 1. (Pl: 905 -&gt; 1 db 500, 2 db 200, 1 db 5)</li>
-</ul></div>
-<div class="cell empty" data-key="ora-07-07_gyak-6"><div class="bar"><span class="lbl">Cella 6</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Definiáljuk egy általunk készített függvény doc sztringjét és nézzük meg a használatát is (pl. kérjünk help-et a függvényünkre)!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-07-07_gyak-7"><div class="bar"><span class="lbl">Cella 7</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="cell empty" data-key="ora-07-07_gyak-8"><div class="bar"><span class="lbl">Cella 8</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><h3>Házi feladatok</h3>
-<p>Készítsünk függvényeket az alábbi feladatok megoldására!</p></div>
-<div class="md"><ul>
-<li>Egy sztring tartalmaz-e angol nagybetűt vagy sem?</li>
-</ul></div>
-<div class="cell empty" data-key="ora-07-07_gyak-9"><div class="bar"><span class="lbl">Cella 9</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Egy sztringben helyes angol név van-e vagy sem? Egy név helyes, ha:</li>
-</ul></div>
-<div class="cell empty" data-key="ora-07-07_gyak-10"><div class="bar"><span class="lbl">Cella 10</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>pontosan egy darab szóköz van benne, de az nincs az elején és a végén,</li>
-</ul></div>
-<div class="cell empty" data-key="ora-07-07_gyak-11"><div class="bar"><span class="lbl">Cella 11</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>az egy db szóközön kívül csak angol kis- és nagybetűk vannak benne,</li>
-</ul></div>
-<div class="cell empty" data-key="ora-07-07_gyak-12"><div class="bar"><span class="lbl">Cella 12</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>a vezetéknév és a keresztnév első betűje nagybetű, a többi kisbetű. (Pl: "Little John" -&gt; helyes, "nemecsek ernő" -&gt; nem helyes)</li>
-</ul></div>
-<div class="cell empty" data-key="ora-07-07_gyak-13"><div class="bar"><span class="lbl">Cella 13</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Adottak síkbeli pontok a derékszögű koordinátáikkal! Határozzuk meg azt a pontot, amelyik a legközelebb van a pontok súlypontjához! Az eredmény a megfelelő pont(ok)ból álló lista legyen! (Pl. [(1, 0), (-1, 0), (0, 3)] -&gt; [(1, 0), (-1, 0)])</li>
-</ul></div>
-<div class="cell empty" data-key="ora-07-07_gyak-14"><div class="bar"><span class="lbl">Cella 14</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Oldjuk meg az előző (6.) heti korcsolyaversenyes feladatot úgy, hogy a rendezésnél lambda függvényt használunk!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-07-07_gyak-15"><div class="bar"><span class="lbl">Cella 15</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div></div></section><section class="sec"><h2><span class="chip">Extra</span>Extra gyakorlás</h2><div class="secbody"><div class="md"><h4>1. Szorítás (clamp)</h4><p>Írj függvényt <code>szorit(x, lo, hi)</code> néven, amely az <code>x</code> értéket a <code>[lo, hi]</code> intervallumba szorítja. Teszt: <code>szorit(15, 0, 10)</code> → 10, <code>szorit(-3, 0, 10)</code> → 0.</p></div><div class="cell empty" data-key="ora-07-x1-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Szorítás (clamp)</summary><div class="secbody"><div class="cell" data-key="ora-07-x1s-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>def szorit(x, lo, hi):
+</ul></div><div class="cell empty" data-key="ora-07-07_gyak-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><section class="sec"><h2><span class="chip">Extra</span>Extra gyakorlás</h2><div class="secbody"><div class="md"><h4>1. Szorítás (clamp)</h4><p>Írj függvényt <code>szorit(x, lo, hi)</code> néven, amely az <code>x</code> értéket a <code>[lo, hi]</code> intervallumba szorítja. Teszt: <code>szorit(15, 0, 10)</code> → 10, <code>szorit(-3, 0, 10)</code> → 0.</p></div><div class="cell empty" data-key="ora-07-x1-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Szorítás (clamp)</summary><div class="secbody"><div class="cell" data-key="ora-07-x1s-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>def szorit(x, lo, hi):
     return max(lo, min(x, hi))
 
 print(szorit(15, 0, 10), szorit(-3, 0, 10))</textarea></div><div class="md explain"><h4>Részletes magyarázat – mi történik a kódban?</h4><p><strong>Mi történik?</strong>
@@ -2133,7 +2101,139 @@ print(szorit(15, 0, 10), szorit(-3, 0, 10))</textarea></div><div class="md expla
 print(sorted(adatok, key=lambda t: (-t[1], t[0])))</textarea></div><div class="md explain"><h4>Részletes magyarázat – mi történik a kódban?</h4><p><strong>Mi történik?</strong>
 - A <code>sorted</code> a <code>key</code> paraméterrel megmondja, mi alapján rendezzen. A <code>lambda t: ...</code> egy névtelen függvény, amely a párból a rendezési kulcsot adja.
 - A <code>(-t[1], t[0])</code> tuple két kritériumot tartalmaz: először a <code>-t[1]</code> (a negatív pontszám miatt csökkenő sorrend), majd a <code>t[0]</code> (a név szerint növekvő sorrend).
-- A tuple-ek összehasonlítása elemenként történik: ha az első elem egyenlő, a második dönt.</p></div></div></details></div></section></section><section class="view" id="ora-08" hidden data-vid="ora-08"><header class="lhead"><div class="kicker">8. hét</div><h1>Modulok és a standard könyvtár I.</h1><div class="actions"><button class="btn ghost runall">Összes cella futtatása</button><button class="btn ghost donebtn">Kész jelölése ✓</button></div></header><section class="sec"><h2><span class="chip">Előadás</span>Előadás anyag</h2><div class="secbody"><div class="md"><h2><a href="https://docs.python.org/3/tutorial/modules.html" target="_blank" rel="noopener">Modulok</a> és <a href="https://docs.python.org/3/tutorial/modules.html#packages" target="_blank" rel="noopener">csomagok</a></h2>
+- A tuple-ek összehasonlítása elemenként történik: ha az első elem egyenlő, a második dönt.</p></div></div></details></div></section><details class="sec solution"><summary>Megoldás – Két szám összege függvénnyel</summary><div class="secbody"><div class="cell" data-key="ora-07-07_gyak-s3-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>def osszeg(a, b):
+    return a + b
+print(osszeg(2, 3))
+print(osszeg(-1.5, 4))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A függvény két paramétert fogad, és visszaadja az összegüket.</li>
+<li>Tesztelés két különböző típusú adattal.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Egy sztring karakterei különbözőek-e vagy sem? (Pl. 'Alma' -&gt; igen, 'alma' -&gt; nem)</li>
+</ul></div><div class="cell empty" data-key="ora-07-07_gyak-2"><div class="bar"><span class="lbl">Cella 2</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Egy sztring karakterei különbözőek?</summary><div class="secbody"><div class="cell" data-key="ora-07-07_gyak-s5-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>def kulonbozo(s):
+    return len(set(s)) == len(s)
+print(kulonbozo(&#x27;Alma&#x27;), kulonbozo(&#x27;alma&#x27;))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A <code>set</code> csak az egyedi karaktereket tartja meg.</li>
+<li>Ha a halmaz hossza megegyezik a sztring hosszával, nincs ismétlődés.</li>
+<li>Az 'a' és az 'A' különböző karakter.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Bővítsük az előadásanyagban szereplő másodfokú egyenlet megoldó függvényt (solve_quadratic) egy új, opcionális paraméterrel, amivel kérhető legyen a komplex gyökök kiszámítása is! A paraméter alapértelmezett értéke esetén csak valós gyököket számoljunk!</li>
+</ul></div><div class="cell empty" data-key="ora-07-07_gyak-3"><div class="bar"><span class="lbl">Cella 3</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Másodfokú egyenlet komplex gyökökkel</summary><div class="secbody"><div class="cell" data-key="ora-07-07_gyak-s7-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>import cmath
+
+def solve_quadratic(a, b, c, komplex=False):
+    d = b * b - 4 * a * c
+    if komplex:
+        s = cmath.sqrt(d)
+    else:
+        if d &lt; 0:
+            return []
+        s = d ** 0.5
+    return [(-b + s) / (2 * a), (-b - s) / (2 * a)]
+
+print(solve_quadratic(1, -3, 2))
+print(solve_quadratic(1, 2, 5))
+print(solve_quadratic(1, 2, 5, komplex=True))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>Az alapértelmezett <code>komplex=False</code> esetben negatív diszkriminánsnál üres listát adunk vissza.</li>
+<li>A <code>komplex=True</code> jelzésre a <code>cmath.sqrt</code> komplex gyököt számol.</li>
+<li>A paraméter alapértéke biztosítja, hogy a régi hívások változatlanul működjenek.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Határozzuk meg egy sztringként megadott pozitív, bináris egész szám decimális értékét! (Pl. '110' -&gt; 6)</li>
+</ul></div><div class="cell empty" data-key="ora-07-07_gyak-4"><div class="bar"><span class="lbl">Cella 4</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Bináris sztring decimális értéke</summary><div class="secbody"><div class="cell" data-key="ora-07-07_gyak-s9-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>def binaris_to_dec(s):
+    ertek = 0
+    for c in s:
+        ertek = ertek * 2 + int(c)
+    return ertek
+print(binaris_to_dec(&#x27;110&#x27;))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>Minden új számjegynél az eddigi értéket duplázzuk, és hozzáadjuk a számjegyet.</li>
+<li>Példa: 1 → 1·2+1 = 3 → 3·2+0 = 6.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Egy számsorozat számtani sorozatot alkot-e vagy sem? (Pl. [1, 2, 3] -&gt; igen, [1, 2, 2] -&gt; nem)</li>
+</ul></div><div class="cell empty" data-key="ora-07-07_gyak-5"><div class="bar"><span class="lbl">Cella 5</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Számtani sorozat ellenőrzése</summary><div class="secbody"><div class="cell" data-key="ora-07-07_gyak-s11-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>def szamtani(lista):
+    if len(lista) &lt; 2:
+        return True
+    d = lista[1] - lista[0]
+    return all(lista[i + 1] - lista[i] == d for i in range(len(lista) - 1))
+print(szamtani([1, 2, 3]), szamtani([1, 2, 2]))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A két első elem különbsége adja a közös különbséget.</li>
+<li>Az <code>all</code> ellenőrzi, hogy minden szomszédos pár különbsége ugyanaz.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Határozzuk meg egy pozitív egész szám, mint euróban kifizetendő pénzösszeg kifizetéséhez szükséges  legkevesebb címletet! Az euró címletei: 500, 200, 100, 50, 20, 10, 5, 2, 1. (Pl: 905 -&gt; 1 db 500, 2 db 200, 1 db 5)</li>
+</ul></div><div class="cell empty" data-key="ora-07-07_gyak-6"><div class="bar"><span class="lbl">Cella 6</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Euró címletek kiadása</summary><div class="secbody"><div class="cell" data-key="ora-07-07_gyak-s13-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>def cimletek(osszeg):
+    cim = (500, 200, 100, 50, 20, 10, 5, 2, 1)
+    res = []
+    for c in cim:
+        db = osszeg // c
+        if db:
+            res.append((c, db))
+            osszeg -= db * c
+    return res
+print(cimletek(905))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A címleteket nagyságrend szerint, nagytól kicsi felé nézzük.</li>
+<li>Az egész osztás (<code>//</code>) megadja, hány darab fér bele.</li>
+<li>A maradékot tovább bontjuk, így a legkevesebb címlet marad.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Definiáljuk egy általunk készített függvény doc sztringjét és nézzük meg a használatát is (pl. kérjünk help-et a függvényünkre)!</li>
+</ul></div><div class="cell empty" data-key="ora-07-07_gyak-7"><div class="bar"><span class="lbl">Cella 7</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Függvény doc sztringje</summary><div class="secbody"><div class="cell" data-key="ora-07-07_gyak-s15-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>def udvozol(nev):
+    &quot;&quot;&quot;Üdvözli a megadott nevű személyt.&quot;&quot;&quot;
+    return f&#x27;Szia, {nev}!&#x27;
+print(udvozol(&#x27;Anna&#x27;))
+print(udvozol.__doc__)</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A függvény első sorában lévő sztring a doc sztring.</li>
+<li>A <code>__doc__</code> attribútumon keresztül elérhető, a <code>help</code> is ezt mutatja.</li>
+</ul></div></div></details><div class="cell empty" data-key="ora-07-07_gyak-8"><div class="bar"><span class="lbl">Cella 8</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><div class="md"><h3>Házi feladatok</h3>
+<p>Készítsünk függvényeket az alábbi feladatok megoldására!</p></div><div class="md"><ul>
+<li>Egy sztring tartalmaz-e angol nagybetűt vagy sem?</li>
+</ul></div><div class="cell empty" data-key="ora-07-07_gyak-9"><div class="bar"><span class="lbl">Cella 9</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Tartalmaz-e nagybetűt? (házi)</summary><div class="secbody"><div class="cell" data-key="ora-07-07_gyak-s19-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>def van_nagybetu(s):
+    return any(c.isascii() and c.isupper() for c in s)
+print(van_nagybetu(&#x27;Alma&#x27;), van_nagybetu(&#x27;alma&#x27;))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>Az <code>any</code> igaz, ha van legalább egy olyan karakter, ami angol nagybetű.</li>
+<li>Az <code>isascii</code> kizárja a magyar ékezetes nagybetűket.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Egy sztringben helyes angol név van-e vagy sem? Egy név helyes, ha:</li>
+</ul></div><div class="cell empty" data-key="ora-07-07_gyak-10"><div class="bar"><span class="lbl">Cella 10</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Helyes angol név ellenőrzése (házi)</summary><div class="secbody"><div class="cell" data-key="ora-07-07_gyak-s21-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>def helyes_nev(s):
+    if s != s.strip():
+        return False
+    if s.count(&#x27; &#x27;) != 1:
+        return False
+    for c in s:
+        if c != &#x27; &#x27; and not (c.isascii() and c.isalpha()):
+            return False
+    vez, ker = s.split(&#x27; &#x27;)
+    return vez == vez.capitalize() and ker == ker.capitalize()
+print(helyes_nev(&#x27;Little John&#x27;), helyes_nev(&#x27;nemecsek ernő&#x27;))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A szóköz-feltételeket a <code>strip</code> és a <code>count</code> ellenőrzi.</li>
+<li>Minden karakter csak angol betű lehet, a szóköz kivételével.</li>
+<li>A <code>capitalize</code> egyezése biztosítja, hogy az első betű nagy és a többi kicsi.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>pontosan egy darab szóköz van benne, de az nincs az elején és a végén,</li>
+</ul></div><div class="cell empty" data-key="ora-07-07_gyak-11"><div class="bar"><span class="lbl">Cella 11</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><div class="md"><ul>
+<li>az egy db szóközön kívül csak angol kis- és nagybetűk vannak benne,</li>
+</ul></div><div class="cell empty" data-key="ora-07-07_gyak-12"><div class="bar"><span class="lbl">Cella 12</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><div class="md"><ul>
+<li>a vezetéknév és a keresztnév első betűje nagybetű, a többi kisbetű. (Pl: "Little John" -&gt; helyes, "nemecsek ernő" -&gt; nem helyes)</li>
+</ul></div><div class="cell empty" data-key="ora-07-07_gyak-13"><div class="bar"><span class="lbl">Cella 13</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><div class="md"><ul>
+<li>Adottak síkbeli pontok a derékszögű koordinátáikkal! Határozzuk meg azt a pontot, amelyik a legközelebb van a pontok súlypontjához! Az eredmény a megfelelő pont(ok)ból álló lista legyen! (Pl. [(1, 0), (-1, 0), (0, 3)] -&gt; [(1, 0), (-1, 0)])</li>
+</ul></div><div class="cell empty" data-key="ora-07-07_gyak-14"><div class="bar"><span class="lbl">Cella 14</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Súlyponthoz legközelebbi pont(ok) (házi)</summary><div class="secbody"><div class="cell" data-key="ora-07-07_gyak-s29-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>import math
+
+def legkozelebbi(pontok):
+    n = len(pontok)
+    sx = sum(p[0] for p in pontok) / n
+    sy = sum(p[1] for p in pontok) / n
+    d = [math.hypot(x - sx, y - sy) for x, y in pontok]
+    m = min(d)
+    return [p for p, di in zip(pontok, d) if abs(di - m) &lt; 1e-9]
+print(legkozelebbi([(1, 0), (-1, 0), (0, 3)]))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A súlypont a koordináták átlaga.</li>
+<li>A <code>math.hypot</code> a távolságot adja a súlyponttól.</li>
+<li>A legkisebb távolságúak közül mind bekerül a listába, ha több is van.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Oldjuk meg az előző (6.) heti korcsolyaversenyes feladatot úgy, hogy a rendezésnél lambda függvényt használunk!</li>
+</ul></div><div class="cell empty" data-key="ora-07-07_gyak-15"><div class="bar"><span class="lbl">Cella 15</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Korcsolyaverseny rendezése lambda-val (házi)</summary><div class="secbody"><div class="cell" data-key="ora-07-07_gyak-s31-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>nevek = [&#x27;Kovács Anna&#x27;, &#x27;Nagy Béla&#x27;]
+pontok = [[5.5, 5.8, 5.6, 5.2], [4.9, 5.0, 5.2, 5.1]]
+lista = [(n, sum(p) / len(p)) for n, p in zip(nevek, pontok)]
+lista.sort(key=lambda x: x[1], reverse=True)
+print(lista)</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A <code>lambda x: x[1]</code> a második elem (az átlag) szerinti rendezést adja.</li>
+<li>A <code>reverse=True</code> csökkenő sorrendbe rendez.</li>
+</ul></div></div></details></div></section></section><section class="view" id="ora-08" hidden data-vid="ora-08"><header class="lhead"><div class="kicker">8. hét</div><h1>Modulok és a standard könyvtár I.</h1><div class="actions"><button class="btn ghost runall">Összes cella futtatása</button><button class="btn ghost donebtn">Kész jelölése ✓</button></div></header><section class="sec"><h2><span class="chip">Előadás</span>Előadás anyag</h2><div class="secbody"><div class="md"><h2><a href="https://docs.python.org/3/tutorial/modules.html" target="_blank" rel="noopener">Modulok</a> és <a href="https://docs.python.org/3/tutorial/modules.html#packages" target="_blank" rel="noopener">csomagok</a></h2>
 <p><strong>Modul</strong>: Python nyelvű fájl.
 - Definíciókat és utasításokat tartalmaz.
 - Ha a modulhoz az <code>xyz.py</code> fájl tartozik, akkor a modulra <code>xyz</code> néven lehet hivatkozni.
@@ -2345,10 +2445,8 @@ for i in range(n):
 # kiírás
 for s in range(2, 13):
     print(f&#x27;{s:2}: {freq[s] / n * 100:.2f}&#x27;)</textarea></div></div></section><section class="sec"><h2><span class="chip">Gyakorlat</span>Gyakorlat</h2><div class="secbody"><div class="md"><h3>Előadás anyag</h3>
-<p>Nézzük meg a 8. heti előadás anyagát tartalmazó Jupyter notebook (08_ea.ipynb) tartalmát! Futtassuk az egyes cellákat, módosítsunk, kisérletezzünk szabadon!</p></div>
-<div class="md"><h3>1. feladat</h3>
-<p>Készítsünk programot, amely szimulál egy n hosszú pénzfeldobás sorozatot, majd kiírja a fejek és írások darabszámát!</p></div>
-<div class="cell" data-key="ora-08-08_gyak-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden># 1. megoldás
+<p>Nézzük meg a 8. heti előadás anyagát tartalmazó Jupyter notebook (08_ea.ipynb) tartalmát! Futtassuk az egyes cellákat, módosítsunk, kisérletezzünk szabadon!</p></div><div class="md"><h3>1. feladat</h3>
+<p>Készítsünk programot, amely szimulál egy n hosszú pénzfeldobás sorozatot, majd kiírja a fejek és írások darabszámát!</p></div><div class="cell" data-key="ora-08-08_gyak-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden># 1. megoldás
 import random
 n = 100
 nheads = 0
@@ -2360,18 +2458,30 @@ for i in range(n):
     else:
         ntails += 1
 print(ntails)
-print(nheads)</textarea></div>
-<div class="cell" data-key="ora-08-08_gyak-2"><div class="bar"><span class="lbl">Cella 2</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden># 2. megoldás
+print(nheads)</textarea></div><div class="cell" data-key="ora-08-08_gyak-2"><div class="bar"><span class="lbl">Cella 2</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden># 2. megoldás
 import random
 n = 100
 x = [random.choice(&#x27;HT&#x27;) for i in range(n)]
 print(x.count(&#x27;H&#x27;))
-print(x.count(&#x27;T&#x27;))</textarea></div>
-<div class="md"><p>Oldjuk meg a feladatot 'fej' és 'írás' dobások használatával!</p></div>
-<div class="cell empty" data-key="ora-08-08_gyak-3"><div class="bar"><span class="lbl">Cella 3</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><h3>2. feladat</h3></div>
-<div class="md"><p>Készítsünk programot, amely szimulál egy n hosszú pénzfeldobás sorozatot, majd kiírja a leghosszabb fej ill. írás sorozat hosszát!</p></div>
-<div class="cell" data-key="ora-08-08_gyak-4"><div class="bar"><span class="lbl">Cella 4</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>import random
+print(x.count(&#x27;T&#x27;))</textarea></div><div class="md"><p>Oldjuk meg a feladatot 'fej' és 'írás' dobások használatával!</p></div><div class="cell empty" data-key="ora-08-08_gyak-3"><div class="bar"><span class="lbl">Cella 3</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><section class="sec"><h2><span class="chip">Extra</span>Extra gyakorlás</h2><div class="secbody"><div class="md"><h4>1. Dobókocka szimuláció</h4><p>Szimuláld 1000 dobókocka-dobást a <code>random</code> modullal, és számold meg, hány hatost dobtál! A <code>random.seed(42)</code> sorral az eredmény reprodukálható legyen.</p></div><div class="cell empty" data-key="ora-08-x1-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Dobókocka szimuláció</summary><div class="secbody"><div class="cell" data-key="ora-08-x1s-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>import random
+random.seed(42)
+hatos = sum(1 for _ in range(1000) if random.randint(1, 6) == 6)
+print(hatos)</textarea></div><div class="md explain"><h4>Részletes magyarázat – mi történik a kódban?</h4><p><strong>Mi történik?</strong>
+- A <code>random.seed(42)</code> rögzíti a véletlenszám-generátor kezdőállapotát, így minden futtatás ugyanazt az eredményt adja.
+- A <code>random.randint(1, 6)</code> egy véletlen egész számot ad 1 és 6 között, a határok is beletartoznak.
+- A generátorkifejezés 1000-szer dob, és minden hatosra ad 1-et. A <code>sum</code> ezeket összeadja.
+- A várható érték körülbelül 1000 / 6 ≈ 167, de a konkrét szám a véletlentől függ.</p></div></div></details><div class="md"><h4>2. Napok különbsége</h4><p>A <code>datetime</code> modullal számold ki, hány nap van 2026. december 10. és 2026. december 24. között!</p></div><div class="cell empty" data-key="ora-08-x2-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Napok különbsége</summary><div class="secbody"><div class="cell" data-key="ora-08-x2s-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>from datetime import date
+print((date(2026, 12, 24) - date(2026, 12, 10)).days)</textarea></div><div class="md explain"><h4>Részletes magyarázat – mi történik a kódban?</h4><p><strong>Mi történik?</strong>
+- A <code>date(2026, 12, 24)</code> és <code>date(2026, 12, 10)</code> dátumobjektumokat hoz létre.
+- A két dátum kivonása egy <code>timedelta</code> objektumot ad, amely az időtartamot reprezentálja.
+- A <code>.days</code> tulajdonság ebből a napok számát adja: 14.</p></div></div></details></div></section><details class="sec solution"><summary>Megoldás – Pénzfeldobás: fejek és írások száma</summary><div class="secbody"><div class="cell" data-key="ora-08-08_gyak-s5-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>import random
+n = 20
+x = [random.choice([&#x27;fej&#x27;, &#x27;írás&#x27;]) for _ in range(n)]
+print(&#x27;fej:&#x27;, x.count(&#x27;fej&#x27;))
+print(&#x27;írás:&#x27;, x.count(&#x27;írás&#x27;))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A <code>random.choice</code> véletlenül választ a két lehetőség közül.</li>
+<li>A <code>count</code> megszámolja az egyes kimenetek előfordulását.</li>
+</ul></div></div></details><div class="md"><h3>2. feladat</h3></div><div class="md"><p>Készítsünk programot, amely szimulál egy n hosszú pénzfeldobás sorozatot, majd kiírja a leghosszabb fej ill. írás sorozat hosszát!</p></div><div class="cell" data-key="ora-08-08_gyak-4"><div class="bar"><span class="lbl">Cella 4</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>import random
 
 def longest_sequence(x, sign):
     maxlen = 0
@@ -2390,8 +2500,7 @@ x = [random.choice(&#x27;HT&#x27;) for i in range(n)]
 
 print(&#x27; &#x27;.join(x))
 print(longest_sequence(x, &#x27;H&#x27;))
-print(longest_sequence(x, &#x27;T&#x27;))</textarea></div>
-<div class="cell" data-key="ora-08-08_gyak-5"><div class="bar"><span class="lbl">Cella 5</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden># ... a leghosszabb sorozat hossza (nem külön-külön számolva)
+print(longest_sequence(x, &#x27;T&#x27;))</textarea></div><div class="cell" data-key="ora-08-08_gyak-5"><div class="bar"><span class="lbl">Cella 5</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden># ... a leghosszabb sorozat hossza (nem külön-külön számolva)
 
 import random
 n = 10
@@ -2409,61 +2518,162 @@ for x in range(1, n):
         sorozat_max = sorozat
         
 print(sorsolas)
-print(sorozat_max)</textarea></div>
-<div class="md"><p>Módosítsuk a megoldást úgy, hogy megadjuk azt is, hogy hány db ilyen (maximális hosszú) sorozat létezett a dobássorozatban!</p></div>
-<div class="cell empty" data-key="ora-08-08_gyak-6"><div class="bar"><span class="lbl">Cella 6</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><h3>Az előadás anyagához kapcsolódó feladatok</h3></div>
-<div class="md"><ul>
+print(sorozat_max)</textarea></div><div class="md"><p>Módosítsuk a megoldást úgy, hogy megadjuk azt is, hogy hány db ilyen (maximális hosszú) sorozat létezett a dobássorozatban!</p></div><div class="cell empty" data-key="ora-08-08_gyak-6"><div class="bar"><span class="lbl">Cella 6</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Leghosszabb fej/írás sorozat és darabszáma</summary><div class="secbody"><div class="cell" data-key="ora-08-08_gyak-s11-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>import random
+n = 20
+x = [random.choice(&#x27;HT&#x27;) for _ in range(n)]
+hossz = []
+akt = 1
+for i in range(1, n):
+    if x[i] == x[i - 1]:
+        akt += 1
+    else:
+        hossz.append(akt)
+        akt = 1
+hossz.append(akt)
+mx = max(hossz)
+print(&#x27;&#x27;.join(x))
+print(&#x27;leghosszabb:&#x27;, mx, &#x27;db:&#x27;, hossz.count(mx))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A <code>akt</code> számlálja az aktuális azonos sorozat hosszát.</li>
+<li>Ha változik a dobás, a sorozatot lezárjuk és új számlálót indítunk.</li>
+<li>A <code>hossz.count(mx)</code> megadja, hány ilyen maximális sorozat volt.</li>
+</ul></div></div></details><div class="md"><h3>Az előadás anyagához kapcsolódó feladatok</h3></div><div class="md"><ul>
 <li>Módosítsuk a személyek és születési dátumok rendezett listáját megadó megoldást úgy, hogy az adott személyeknek ne a születési dátumát, hanem az életkorát (a betöltött évek száma) jelenítsük meg!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-08-08_gyak-7"><div class="bar"><span class="lbl">Cella 7</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
+</ul></div><div class="cell empty" data-key="ora-08-08_gyak-7"><div class="bar"><span class="lbl">Cella 7</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Életkor kiszámítása születési dátumból</summary><div class="secbody"><div class="cell" data-key="ora-08-08_gyak-s14-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>from datetime import date
+szemelyek = [(&#x27;Anna&#x27;, date(1990, 5, 17)), (&#x27;Béla&#x27;, date(1985, 1, 3)), (&#x27;Cili&#x27;, date(2001, 11, 30))]
+ma = date(2026, 12, 13)
+def eletkor(szul, ma):
+    return ma.year - szul.year - ((ma.month, ma.day) &lt; (szul.month, szul.day))
+for nev, szul in sorted(szemelyek, key=lambda p: p[1]):
+    print(f&#x27;{nev:&lt;8}{eletkor(szul, ma)} év&#x27;)</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>Az évek különbsége adja az életkort.</li>
+<li>Ha a születésnap még nem volt meg az idén, levonunk egy évet. Ezt a tuple-összehasonlítás adja.</li>
+<li>A születési dátum szerint rendezett listát írjuk ki.</li>
+</ul></div></div></details><div class="md"><ul>
 <li>Oldjuk meg a két kockával dobott dobásösszeg gyakoriságok meghatározását szótár segítségével!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-08-08_gyak-8"><div class="bar"><span class="lbl">Cella 8</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
+</ul></div><div class="cell empty" data-key="ora-08-08_gyak-8"><div class="bar"><span class="lbl">Cella 8</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Kockadobás összegeinek gyakorisága szótárral</summary><div class="secbody"><div class="cell" data-key="ora-08-08_gyak-s16-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>import random
+gyak = {}
+for _ in range(1000):
+    s = random.randint(1, 6) + random.randint(1, 6)
+    gyak[s] = gyak.get(s, 0) + 1
+for s in sorted(gyak):
+    print(s, gyak[s])</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A szótár kulcsa a dobásösszeg, értéke a gyakoriság.</li>
+<li>A <code>get(s, 0)</code> nulláról indítja a számlálót, ha az összeg még nem szerepelt.</li>
+</ul></div></div></details><div class="md"><ul>
 <li>Hasonlítsuk össze (azaz 'mérjük meg') a 20. századi péntek 13-kák számát meghatározó megoldások futási idejét!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-08-08_gyak-9"><div class="bar"><span class="lbl">Cella 9</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="cell empty" data-key="ora-08-08_gyak-10"><div class="bar"><span class="lbl">Cella 10</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><h3>Feladatok</h3></div>
-<div class="md"><ul>
+</ul></div><div class="cell empty" data-key="ora-08-08_gyak-9"><div class="bar"><span class="lbl">Cella 9</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Péntek 13-ák számának futási ideje</summary><div class="secbody"><div class="cell" data-key="ora-08-08_gyak-s18-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>import time, datetime
+
+def loop_datetime():
+    return sum(1 for y in range(1900, 2000) for m in range(1, 13) if datetime.date(y, m, 13).weekday() == 4)
+
+def zeller(y, m, d):
+    if m &lt; 3:
+        m += 12
+        y -= 1
+    k, j = y % 100, y // 100
+    return (d + (13 * (m + 1)) // 5 + k + k // 4 + j // 4 + 5 * j) % 7
+
+def loop_zeller():
+    return sum(1 for y in range(1900, 2000) for m in range(1, 13) if zeller(y, m, 13) == 6)
+
+for f in (loop_datetime, loop_zeller):
+    t = time.perf_counter()
+    n = f()
+    dt = time.perf_counter() - t
+    print(f.__name__, n, f&#x27;{dt * 1000:.2f} ms&#x27;)</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>Az első megoldás a beépített <code>datetime</code>-ot használja, a második a Zeller-képlettel számol.</li>
+<li>A <code>perf_counter</code> két időpont különbségéből méri az időt.</li>
+<li>Mindkettő ugyanazt a darabszámot kell adja, csak a futási idejük különbözik.</li>
+</ul></div></div></details><div class="cell empty" data-key="ora-08-08_gyak-10"><div class="bar"><span class="lbl">Cella 10</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><div class="md"><h3>Feladatok</h3></div><div class="md"><ul>
 <li>Készítsünk egy saját modult (azaz egy py kiterjesztésű szövegfájlt, amiben legyen pl. egy saját függvény)! Használjuk ezt a saját modult (azaz hívjuk meg pl. a modulban lévő függvényt)!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-08-08_gyak-11"><div class="bar"><span class="lbl">Cella 11</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
+</ul></div><div class="cell empty" data-key="ora-08-08_gyak-11"><div class="bar"><span class="lbl">Cella 11</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Saját modul készítése és használata</summary><div class="secbody"><div class="cell" data-key="ora-08-08_gyak-s22-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>with open(&#x27;sajat_modul.py&#x27;, &#x27;w&#x27;, encoding=&#x27;utf-8&#x27;) as f:
+    f.write(&quot;def udvozol(nev):\n    return f&#x27;Szia, {nev}!&#x27;\n&quot;)
+import sys
+sys.path.insert(0, &#x27;.&#x27;)
+import sajat_modul
+print(sajat_modul.udvozol(&#x27;Anna&#x27;))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A modult egy <code>.py</code> fájlba írjuk, és <code>import</code>-tal használjuk.</li>
+<li>A fájl neve (<code>sajat_modul</code>) lesz a modul neve.</li>
+<li>A <code>modul.függvény</code> alakban hívjuk meg a függvényt.</li>
+</ul></div></div></details><div class="md"><ul>
 <li>Határozzuk meg és írjuk ki azt, hogy hány napot éltünk!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-08-08_gyak-12"><div class="bar"><span class="lbl">Cella 12</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
+</ul></div><div class="cell empty" data-key="ora-08-08_gyak-12"><div class="bar"><span class="lbl">Cella 12</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Hány napot éltünk?</summary><div class="secbody"><div class="cell" data-key="ora-08-08_gyak-s24-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>from datetime import date
+szul = date(2000, 5, 17)
+ma = date(2026, 12, 13)
+print((ma - szul).days, &#x27;nap&#x27;)</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>Két <code>date</code> objektum különbsége <code>timedelta</code>, aminek a <code>days</code> attribútuma a napok száma.</li>
+</ul></div></div></details><div class="md"><ul>
 <li>Generáljunk véletlenszerűen egy ezévi (helyes) dátumot!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-08-08_gyak-13"><div class="bar"><span class="lbl">Cella 13</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
+</ul></div><div class="cell empty" data-key="ora-08-08_gyak-13"><div class="bar"><span class="lbl">Cella 13</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Véletlen dátum egy évben</summary><div class="secbody"><div class="cell" data-key="ora-08-08_gyak-s26-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>import random
+from datetime import date, timedelta
+ev = 2026
+elso = date(ev, 1, 1)
+napok = (date(ev + 1, 1, 1) - elso).days
+print(elso + timedelta(days=random.randrange(napok)))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>Kiszámoljuk az év napjainak számát.</li>
+<li>A <code>randrange</code> egy véletlen eltolást ad az év első napjától.</li>
+<li>A <code>timedelta</code>-val hozzáadva a dátumot kapjuk.</li>
+</ul></div></div></details><div class="md"><ul>
 <li>Készítsünk programot, amelyik 'kő-papír-olló' játékot szimulál két játékos között! Generáljunk n db véletlen 'választás-párt', értékeljük ki ezeket és adjuk meg, hogy hányszor nyert az első, hányszor a második játékos, ill. hány döntetlen született!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-08-08_gyak-14"><div class="bar"><span class="lbl">Cella 14</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="cell empty" data-key="ora-08-08_gyak-15"><div class="bar"><span class="lbl">Cella 15</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><h3>Házi feladatok</h3></div>
-<div class="md"><ul>
+</ul></div><div class="cell empty" data-key="ora-08-08_gyak-14"><div class="bar"><span class="lbl">Cella 14</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Kő-papír-olló szimuláció</summary><div class="secbody"><div class="cell" data-key="ora-08-08_gyak-s28-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>import random
+n = 10
+valasztasok = [&#x27;k&#x27;, &#x27;p&#x27;, &#x27;o&#x27;]
+gyoz = {(&#x27;k&#x27;, &#x27;o&#x27;), (&#x27;p&#x27;, &#x27;k&#x27;), (&#x27;o&#x27;, &#x27;p&#x27;)}
+elso = masodik = dontetlen = 0
+for _ in range(n):
+    a, b = random.choice(valasztasok), random.choice(valasztasok)
+    if a == b:
+        dontetlen += 1
+    elif (a, b) in gyoz:
+        elso += 1
+    else:
+        masodik += 1
+print(elso, masodik, dontetlen)</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A nyerő párokat egy halmazba tesszük (pl. kő legyőzi az ollót).</li>
+<li>Azonos választás döntetlen, különben a halmaz alapján dől el a játék.</li>
+</ul></div></div></details><div class="cell empty" data-key="ora-08-08_gyak-15"><div class="bar"><span class="lbl">Cella 15</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><div class="md"><h3>Házi feladatok</h3></div><div class="md"><ul>
 <li>Az ember nem betűnként olvas, hanem valahogy másképp (pl. 'ránézéssel'). Ennek igazolására alakítsunk át egy mondatot (amelyben a szavak csak kisbetűket tartalmaznak és a szavak között pontosan egy db szóköz található) úgy, hogy a szavak sorrendjét megtartjuk, de a szavakat átalakítjuk! A legfeljebb 3 betűt tartalmazó szavak maradjanak változatlanok, a hosszabbak esetén az első és utolsó betűt a helyükön hagyva, a többi betűt keverjük meg véletlenszerűen! Nézzük meg, hogy el tudjuk-e olvasni az átalakított mondatot is kb. ugyanolyan gyorsan, mint az eredetit! Pl. 'na el tudod ezt is gyorsan olvasni' =&gt; 'na el tdoud ezt is gsryaon onslvai'.</li>
-</ul></div>
-<div class="cell empty" data-key="ora-08-08_gyak-16"><div class="bar"><span class="lbl">Cella 16</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
+</ul></div><div class="cell empty" data-key="ora-08-08_gyak-16"><div class="bar"><span class="lbl">Cella 16</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Mondat átalakítása: belső betűk keverése (házi)</summary><div class="secbody"><div class="cell" data-key="ora-08-08_gyak-s32-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>import random
+mondat = &#x27;na el tudod ezt is gyorsan olvasni&#x27;
+def atalakit(szo):
+    if len(szo) &lt;= 3:
+        return szo
+    belso = list(szo[1:-1])
+    random.shuffle(belso)
+    return szo[0] + &#x27;&#x27;.join(belso) + szo[-1]
+print(&#x27; &#x27;.join(atalakit(sz) for sz in mondat.split()))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A <code>split()</code> a szavakat adja, a <code>join</code> visszailleszti őket szóközzel.</li>
+<li>Az első és utolsó betű marad, a belsőt a <code>random.shuffle</code> keveri.</li>
+<li>A legfeljebb 3 betűs szavak változatlanok maradnak.</li>
+</ul></div></div></details><div class="md"><ul>
 <li>Nehezítsük az előző feladatot a magyar két (pl. 'gy', 'sz'), ill. hárombetűs ('dzs') 'betűk' kezelésével! Az ilyen 'betűket' egy betűként kezeljük! Pl. a 'gyász' szó így 'hárombetűs' szó lévén nem fog megváltozni, de a 'lándzsa' szó 'ötbetűs', aminek egy átalakítása lehet a 'ldzsána' szó (ahol a 'dzs' betű egyben maradt)!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-08-08_gyak-17"><div class="bar"><span class="lbl">Cella 17</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div></div></section><section class="sec"><h2><span class="chip">Extra</span>Extra gyakorlás</h2><div class="secbody"><div class="md"><h4>1. Dobókocka szimuláció</h4><p>Szimuláld 1000 dobókocka-dobást a <code>random</code> modullal, és számold meg, hány hatost dobtál! A <code>random.seed(42)</code> sorral az eredmény reprodukálható legyen.</p></div><div class="cell empty" data-key="ora-08-x1-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Dobókocka szimuláció</summary><div class="secbody"><div class="cell" data-key="ora-08-x1s-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>import random
-random.seed(42)
-hatos = sum(1 for _ in range(1000) if random.randint(1, 6) == 6)
-print(hatos)</textarea></div><div class="md explain"><h4>Részletes magyarázat – mi történik a kódban?</h4><p><strong>Mi történik?</strong>
-- A <code>random.seed(42)</code> rögzíti a véletlenszám-generátor kezdőállapotát, így minden futtatás ugyanazt az eredményt adja.
-- A <code>random.randint(1, 6)</code> egy véletlen egész számot ad 1 és 6 között, a határok is beletartoznak.
-- A generátorkifejezés 1000-szer dob, és minden hatosra ad 1-et. A <code>sum</code> ezeket összeadja.
-- A várható érték körülbelül 1000 / 6 ≈ 167, de a konkrét szám a véletlentől függ.</p></div></div></details><div class="md"><h4>2. Napok különbsége</h4><p>A <code>datetime</code> modullal számold ki, hány nap van 2026. december 10. és 2026. december 24. között!</p></div><div class="cell empty" data-key="ora-08-x2-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Napok különbsége</summary><div class="secbody"><div class="cell" data-key="ora-08-x2s-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>from datetime import date
-print((date(2026, 12, 24) - date(2026, 12, 10)).days)</textarea></div><div class="md explain"><h4>Részletes magyarázat – mi történik a kódban?</h4><p><strong>Mi történik?</strong>
-- A <code>date(2026, 12, 24)</code> és <code>date(2026, 12, 10)</code> dátumobjektumokat hoz létre.
-- A két dátum kivonása egy <code>timedelta</code> objektumot ad, amely az időtartamot reprezentálja.
-- A <code>.days</code> tulajdonság ebből a napok számát adja: 14.</p></div></div></details></div></section></section><section class="view" id="ora-09" hidden data-vid="ora-09"><header class="lhead"><div class="kicker">9. hét</div><h1>Fájlkezelés, szóstatisztika, Premier League</h1><div class="actions"><button class="btn ghost runall">Összes cella futtatása</button><button class="btn ghost donebtn">Kész jelölése ✓</button></div></header><section class="sec"><h2><span class="chip">Előadás</span>Előadás anyag</h2><div class="secbody"><div class="md"><h2><a href="https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files" target="_blank" rel="noopener">Fájlkezelés</a></h2>
+</ul></div><div class="cell empty" data-key="ora-08-08_gyak-17"><div class="bar"><span class="lbl">Cella 17</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Mondat átalakítása: digrafok kezelése (házi)</summary><div class="secbody"><div class="cell" data-key="ora-08-08_gyak-s34-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>import random
+mondat = &#x27;a lándzsa gyász szó olvasni&#x27;
+DIGRAFOK = [&#x27;dzs&#x27;, &#x27;gy&#x27;, &#x27;ly&#x27;, &#x27;ny&#x27;, &#x27;sz&#x27;, &#x27;ty&#x27;, &#x27;zs&#x27;, &#x27;cs&#x27;, &#x27;dz&#x27;]
+def egysegek(szo):
+    res, i = [], 0
+    while i &lt; len(szo):
+        for d in DIGRAFOK:
+            if szo.startswith(d, i):
+                res.append(d)
+                i += len(d)
+                break
+        else:
+            res.append(szo[i])
+            i += 1
+    return res
+def atalakit(szo):
+    e = egysegek(szo)
+    if len(e) &lt;= 3:
+        return szo
+    belso = e[1:-1]
+    random.shuffle(belso)
+    return &#x27;&#x27;.join([e[0]] + belso + [e[-1]])
+print(&#x27; &#x27;.join(atalakit(sz) for sz in mondat.split()))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A szavakat először betűkre és digrafokra (pl. <code>dzs</code>, <code>gy</code>) bontjuk.</li>
+<li>A hosszú digrafokat (<code>dzs</code>) előre kell vizsgálni, különben <code>d</code>+<code>z</code>+<code>s</code>-re esnének szét.</li>
+<li>A digrafok egységként keverednek, így a <code>dzs</code> nem törik szét.</li>
+</ul></div></div></details></div></section></section><section class="view" id="ora-09" hidden data-vid="ora-09"><header class="lhead"><div class="kicker">9. hét</div><h1>Fájlkezelés, szóstatisztika, Premier League</h1><div class="actions"><button class="btn ghost runall">Összes cella futtatása</button><button class="btn ghost donebtn">Kész jelölése ✓</button></div></header><section class="sec"><h2><span class="chip">Előadás</span>Előadás anyag</h2><div class="secbody"><div class="md"><h2><a href="https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files" target="_blank" rel="noopener">Fájlkezelés</a></h2>
 <ul>
 <li>A fájl valamilyen adathordozón tárolt, logikailag összefüggő adatok összessége.</li>
 <li>Egy fájl életciklusa a következő lépésekből áll:
@@ -2674,34 +2884,10 @@ for t in ranking:
     idx += 1
     s = teams[t]
     print(f&#x27;{idx:2}. {t:25} {s[1]:4} {s[2]:4} {s[0]:4}&#x27;)</textarea></div></div></section><section class="sec"><h2><span class="chip">Gyakorlat</span>Gyakorlat</h2><div class="secbody"><div class="md"><h3>Előadás anyag</h3>
-<p>Nézzük meg a 9. heti előadás anyagát tartalmazó Jupyter notebook (09_ea.ipynb) tartalmát! Futtassuk az egyes cellákat, módosítsunk, kisérletezzünk szabadon!</p></div>
-<div class="md"><h3>Feladatok</h3>
-<p>Készítsünk programokat az alábbi feladatokra!</p></div>
-<div class="md"><ul>
+<p>Nézzük meg a 9. heti előadás anyagát tartalmazó Jupyter notebook (09_ea.ipynb) tartalmát! Futtassuk az egyes cellákat, módosítsunk, kisérletezzünk szabadon!</p></div><div class="md"><h3>Feladatok</h3>
+<p>Készítsünk programokat az alábbi feladatokra!</p></div><div class="md"><ul>
 <li>Olvassuk be a 'matrix.txt' adatait, majd határozzuk meg minden egyes oszlopra az 1-esek darabszámát!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-09-09_gyak-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Határozzuk meg az 'igazi.txt' fájlban található leghosszabb és legrövidebb szót!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-09-09_gyak-2"><div class="bar"><span class="lbl">Cella 2</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Hány olyan szó van a 'hamlet.txt' fájlban, amiben csak betű van?</li>
-</ul></div>
-<div class="cell empty" data-key="ora-09-09_gyak-3"><div class="bar"><span class="lbl">Cella 3</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Határozzuk meg a 'hamlet.txt' fájl szavaira azt, hogy a szavak hányadrésze tartalmaz angol nagybetűt!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-09-09_gyak-4"><div class="bar"><span class="lbl">Cella 4</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>Határozzuk meg a Premier League adatok ('pl.txt') alapján (a tabella elkészítése nélkül), hogy egy adott csapat (pl. 'Liverpool FC') hány gólt rúgott a szezonban!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-09-09_gyak-5"><div class="bar"><span class="lbl">Cella 5</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="md"><ul>
-<li>A Premier League eredménytáblázatát (a tabellát) ne a képernyőre, hanem szövegfájlba írjuk ki, ahol a fájl nevében szerepeljen a forduló sorszáma is (amellyel bezárólag készül a tabella, például: 'pl_tab_02.txt' a 2. forduló utáni tabellát tartalmazza)!</li>
-</ul></div>
-<div class="cell empty" data-key="ora-09-09_gyak-6"><div class="bar"><span class="lbl">Cella 6</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div>
-<div class="cell empty" data-key="ora-09-09_gyak-7"><div class="bar"><span class="lbl">Cella 7</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div></div></section><section class="sec"><h2><span class="chip">Extra</span>Extra gyakorlás</h2><div class="secbody"><div class="md"><h4>1. Szószám fájlban</h4><p>Írj függvényt <code>szoszam(utvonal)</code> néven, amely megadja a fájlban lévő szavak számát! Teszteléshez először írd ki a <code>teszt.txt</code> fájlba: <code>'egy kettő három\nnégy öt'</code>, majd olvasd vissza. Az eredmény 5 legyen.</p></div><div class="cell empty" data-key="ora-09-x1-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Szószám fájlban</summary><div class="secbody"><div class="cell" data-key="ora-09-x1s-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>def szoszam(utvonal):
+</ul></div><div class="cell empty" data-key="ora-09-09_gyak-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><section class="sec"><h2><span class="chip">Extra</span>Extra gyakorlás</h2><div class="secbody"><div class="md"><h4>1. Szószám fájlban</h4><p>Írj függvényt <code>szoszam(utvonal)</code> néven, amely megadja a fájlban lévő szavak számát! Teszteléshez először írd ki a <code>teszt.txt</code> fájlba: <code>'egy kettő három\nnégy öt'</code>, majd olvasd vissza. Az eredmény 5 legyen.</p></div><div class="cell empty" data-key="ora-09-x1-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Szószám fájlban</summary><div class="secbody"><div class="cell" data-key="ora-09-x1s-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>def szoszam(utvonal):
     with open(utvonal, encoding=&#x27;utf-8&#x27;) as f:
         return len(f.read().split())
 
@@ -2721,7 +2907,85 @@ print(osszeg)</textarea></div><div class="md explain"><h4>Részletes magyarázat
 - Az első <code>with</code> blokk írási módban (<code>'w'</code>) nyitja meg a fájlt, és minden négyzetet külön sorba ír. A <code>\n</code> a sortörés.
 - A második <code>with</code> blokk olvasásban nyitja meg ugyanazt a fájlt. A <code>for sor in f</code> soronként olvassa be.
 - Az <code>int(sor)</code> a sorban lévő szöveget számmá alakítja, mert a fájlból beolvasott adat mindig sztring.
-- A <code>sum</code> összeadja a számokat: <code>1 + 4 + 9 + 16 + 25 = 55</code>.</p></div></div></details></div></section></section><section class="view" id="ora-10" hidden data-vid="ora-10"><header class="lhead"><div class="kicker">10. hét</div><h1>Kivételkezelés, hibakeresés, standard könyvtár II.</h1><div class="actions"><button class="btn ghost runall">Összes cella futtatása</button><button class="btn ghost donebtn">Kész jelölése ✓</button></div></header><section class="sec"><h2><span class="chip">Előadás</span>Előadás anyag</h2><div class="secbody"><div class="md"><h2><a href="https://docs.python.org/3/tutorial/errors.html" target="_blank" rel="noopener">Kivételkezelés</a></h2>
+- A <code>sum</code> összeadja a számokat: <code>1 + 4 + 9 + 16 + 25 = 55</code>.</p></div></div></details></div></section><details class="sec solution"><summary>Megoldás – Oszloponkénti egyesek száma (matrix.txt)</summary><div class="secbody"><div class="cell" data-key="ora-09-09_gyak-s3-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>with open(&#x27;matrix.txt&#x27;, encoding=&#x27;utf-8&#x27;) as f:
+    sorok = [list(map(int, s.split())) for s in f if s.strip()]
+for j in range(len(sorok[0])):
+    print(f&#x27;{j + 1}. oszlop: {sum(sor[j] for sor in sorok)}&#x27;)</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A fájl minden sorát számok listájává alakítjuk.</li>
+<li>Egy oszlop egyeseinek száma az oszlop elemeinek összege (csak 0 és 1 van benne).</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Határozzuk meg az 'igazi.txt' fájlban található leghosszabb és legrövidebb szót!</li>
+</ul></div><div class="cell empty" data-key="ora-09-09_gyak-2"><div class="bar"><span class="lbl">Cella 2</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Leghosszabb és legrövidebb szó (igazi.txt)</summary><div class="secbody"><div class="cell" data-key="ora-09-09_gyak-s5-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>with open(&#x27;igazi.txt&#x27;, encoding=&#x27;utf-8&#x27;) as f:
+    szavak = f.read().split()
+print(&#x27;leghosszabb:&#x27;, max(szavak, key=len))
+print(&#x27;legrövidebb:&#x27;, min(szavak, key=len))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A <code>split()</code> szavakra bontja a fájl tartalmát.</li>
+<li>A <code>max</code>/<code>min</code> a <code>key=len</code> paraméterrel a hosszuk szerint keres.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Hány olyan szó van a 'hamlet.txt' fájlban, amiben csak betű van?</li>
+</ul></div><div class="cell empty" data-key="ora-09-09_gyak-3"><div class="bar"><span class="lbl">Cella 3</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Csak betűt tartalmazó szavak száma (hamlet.txt)</summary><div class="secbody"><div class="cell" data-key="ora-09-09_gyak-s7-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>with open(&#x27;hamlet.txt&#x27;, encoding=&#x27;utf-8&#x27;) as f:
+    szavak = f.read().split()
+print(sum(1 for sz in szavak if sz.isalpha()))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>Az <code>isalpha</code> igaz, ha a szó csak betűkből áll.</li>
+<li>A szavakhoz tapadó írásjelek miatt a 'Hamlet,' nem számít betűs szónak.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Határozzuk meg a 'hamlet.txt' fájl szavaira azt, hogy a szavak hányadrésze tartalmaz angol nagybetűt!</li>
+</ul></div><div class="cell empty" data-key="ora-09-09_gyak-4"><div class="bar"><span class="lbl">Cella 4</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Nagybetűt tartalmazó szavak aránya (hamlet.txt)</summary><div class="secbody"><div class="cell" data-key="ora-09-09_gyak-s9-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>with open(&#x27;hamlet.txt&#x27;, encoding=&#x27;utf-8&#x27;) as f:
+    szavak = f.read().split()
+nagy = sum(1 for sz in szavak if any(c.isascii() and c.isupper() for c in sz))
+print(f&#x27;{nagy / len(szavak):.2%}&#x27;)</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A szavak közül számoljuk, hányban van angol nagybetű.</li>
+<li>Az osztás a teljes szószámhoz viszonyított arányt adja.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>Határozzuk meg a Premier League adatok ('pl.txt') alapján (a tabella elkészítése nélkül), hogy egy adott csapat (pl. 'Liverpool FC') hány gólt rúgott a szezonban!</li>
+</ul></div><div class="cell empty" data-key="ora-09-09_gyak-5"><div class="bar"><span class="lbl">Cella 5</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Liverpool gólszáma a szezonban (pl.txt)</summary><div class="secbody"><div class="cell" data-key="ora-09-09_gyak-s11-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>csapat = &#x27;Liverpool FC&#x27;
+gol = 0
+with open(&#x27;pl.txt&#x27;, encoding=&#x27;utf-8&#x27;) as f:
+    for sor in f:
+        if sor.startswith(&#x27;#&#x27;) or not sor.strip():
+            continue
+        _, hazai, vendeg, gh, gv = sor.rstrip(&#x27;\n&#x27;).split(&#x27;\t&#x27;)
+        if hazai == csapat:
+            gol += int(gh)
+        if vendeg == csapat:
+            gol += int(gv)
+print(csapat, gol)</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A kommentsorok (<code>#</code>) és üres sorok kimaradnak.</li>
+<li>A mezők tabulátorral vannak elválasztva.</li>
+<li>Ha a csapat hazai, a hazai gólok, ha vendég, a vendéggólok jönnek be.</li>
+</ul></div></div></details><div class="md"><ul>
+<li>A Premier League eredménytáblázatát (a tabellát) ne a képernyőre, hanem szövegfájlba írjuk ki, ahol a fájl nevében szerepeljen a forduló sorszáma is (amellyel bezárólag készül a tabella, például: 'pl_tab_02.txt' a 2. forduló utáni tabellát tartalmazza)!</li>
+</ul></div><div class="cell empty" data-key="ora-09-09_gyak-6"><div class="bar"><span class="lbl">Cella 6</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div><details class="sec solution"><summary>Megoldás – Tabella fájlba a fordulóig (pl.txt)</summary><div class="secbody"><div class="cell" data-key="ora-09-09_gyak-s13-1"><div class="bar"><span class="lbl">Cella 1</span><span class="sp"></span><span class="hint">Ctrl+Enter futtatja</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden>def tabella_fajlba(fordulo):
+    pont = {}
+    with open(&#x27;pl.txt&#x27;, encoding=&#x27;utf-8&#x27;) as f:
+        for sor in f:
+            if sor.startswith(&#x27;#&#x27;) or not sor.strip():
+                continue
+            ford, h, v, gh, gv = sor.rstrip(&#x27;\n&#x27;).split(&#x27;\t&#x27;)
+            if int(ford) &gt; fordulo:
+                continue
+            gh, gv = int(gh), int(gv)
+            pont.setdefault(h, 0)
+            pont.setdefault(v, 0)
+            if gh &gt; gv:
+                pont[h] += 3
+            elif gh &lt; gv:
+                pont[v] += 3
+            else:
+                pont[h] += 1
+                pont[v] += 1
+    rendezett = sorted(pont.items(), key=lambda p: (-p[1], p[0]))
+    nev = f&#x27;pl_tab_{fordulo:02d}.txt&#x27;
+    with open(nev, &#x27;w&#x27;, encoding=&#x27;utf-8&#x27;) as f:
+        for i, (csapat, p) in enumerate(rendezett, 1):
+            f.write(f&#x27;{i:&gt;2}. {csapat:&lt;28}{p:&gt;3}\n&#x27;)
+    return nev
+print(tabella_fajlba(2))</textarea></div><div class="md explain"><h4>Magyarázat – lépésenként</h4><ul>
+<li>A győzelem 3, a döntetlen 1 pont.</li>
+<li>A fordulószám-szűrés csak az adott fordulóig beszámítja a mérkőzéseket.</li>
+<li>A rendezés pontszám szerint csökkenő, egyenlőségnél név szerint.</li>
+<li>A fájl neve tartalmazza a fordulót (<code>pl_tab_02.txt</code>).</li>
+</ul></div></div></details><div class="cell empty" data-key="ora-09-09_gyak-7"><div class="bar"><span class="lbl">Cella 7</span><span class="sp"></span><span class="hint">Üres cella – írd ide a megoldást</span><button class="btn ghost steps">Lépésenként</button><button class="btn run">▶ Futtatás</button><button class="btn ghost reset">Eredeti</button></div><div class="ed"></div><div class="out"></div><textarea hidden></textarea></div></div></section></section><section class="view" id="ora-10" hidden data-vid="ora-10"><header class="lhead"><div class="kicker">10. hét</div><h1>Kivételkezelés, hibakeresés, standard könyvtár II.</h1><div class="actions"><button class="btn ghost runall">Összes cella futtatása</button><button class="btn ghost donebtn">Kész jelölése ✓</button></div></header><section class="sec"><h2><span class="chip">Előadás</span>Előadás anyag</h2><div class="secbody"><div class="md"><h2><a href="https://docs.python.org/3/tutorial/errors.html" target="_blank" rel="noopener">Kivételkezelés</a></h2>
 <ul>
 <li>A kivételkezelés egy modern megközelítés a hibakezelésre. Lehetővé teszi hogy a legalkalmasabb helyen végezzük el a hibakezelést.</li>
 <li>A korábban uralkodó a hibakód alapú nehézkesebb. Tegyük fel, hogy a függvényhívási stack sokadik szintjén lép fel egy hiba. A hibát a kód sok pontján kell kezelni (a hívó függvényben, a hívót hívó függvényben stb.), ami kódduplikáláshoz vagy GOTO utasítások alkalmazásához vezet.</li>
