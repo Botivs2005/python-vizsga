@@ -9,6 +9,9 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/hint/show-hint.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 <style>
 :root{--bg:#f5f6f8;--panel:#fff;--ink:#1d2330;--muted:#6b7385;--line:#e4e7ee;--acc:#3d6cf0;--acc2:#0f9f78;--warn:#c2410c;--code:#1b1e25;--sb:#fff;--shadow:0 1px 2px rgba(16,24,40,.04),0 4px 14px rgba(16,24,40,.05)}
 @media (prefers-color-scheme:dark){:root{--bg:#12141a;--panel:#1a1d26;--ink:#e6e9f0;--muted:#98a1b3;--line:#2a2f3c;--acc:#7b9cff;--acc2:#4fd1a8;--code:#0e1015;--sb:#171a22;--shadow:none}}
@@ -9845,5 +9848,6 @@ $('#qstart').addEventListener('click', startQuiz);
 showView();
 setStatus('', 'Python még nem töltődött be – az első futtatásnál indul');
 </script>
+<script>window.addEventListener("load",function(){if(window.renderMathInElement){renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"\[",right:"\]",display:true},{left:"$",right:"$",display:false},{left:"\(",right:"\)",display:false}],throwOnError:false,ignoredTags:["script","noscript","style","textarea","pre","code"]});}});</script>
 </body>
 </html>
