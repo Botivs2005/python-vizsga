@@ -20,7 +20,7 @@
 html,body{margin:0;height:100%}
 body{font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15.5px}
 aside::-webkit-scrollbar{display:none}
-.app{display:grid;grid-template-columns:290px 1fr;height:100vh}
+.app{display:grid;grid-template-columns:290px 1fr;min-height:100vh}
 aside{background:var(--sb);border-right:1px solid var(--line);overflow-y:auto;scrollbar-width:none;padding:18px 14px;position:sticky;top:0;height:100vh}
 .brand{font-weight:700;font-size:17px;letter-spacing:.2px;padding:4px 8px 14px}
 .brand span{color:var(--acc)}
@@ -33,7 +33,7 @@ aside{background:var(--sb);border-right:1px solid var(--line);overflow-y:auto;sc
 .nl .dot{width:8px;height:8px;border-radius:50%;background:var(--line);margin-top:6px;flex:none}
 .nl.done .dot{background:var(--acc2)}
 .nl.hidden-by-search{display:none}
-main{overflow-y:auto;height:100vh;padding:40px 48px 80px}
+main{min-height:100vh;padding:40px 48px 80px}
 .view{max-width:940px;margin:0 auto}
 .lhead{margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid var(--line)}
 .kicker{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--acc);font-weight:700}
